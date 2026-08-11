@@ -1,0 +1,322 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DJO-SKIN | Savon Noir Marocain Beldi 500g</title>
+<meta name="description" content="DJO-SKIN, savon noir marocain beldi 100% naturel. Deux formules au choix : au Nila bleu ou à l'Aker Fassi. Pot de 500 g, 5 000 FCFA. Disponible à San Pedro.">
+<meta name="theme-color" content="#FAF2F3">
+<meta property="og:title" content="DJO-SKIN | Savon Noir Marocain Beldi 500g">
+<meta property="og:description" content="Sublimez votre teint. Savon noir marocain 100% naturel, au Nila bleu ou à l'Aker Fassi.">
+<meta property="og:type" content="product">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<span id="top-sentinel" aria-hidden="true"></span>
+
+<!-- ============================ NAV ============================ -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">DJO<i>-</i>SKIN</a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="#formules">Les formules</a>
+      <a href="#rituel">Le rituel</a>
+      <a href="#geste">Le geste</a>
+      <a href="#commander">Le produit</a>
+    </nav>
+    <button class="btn btn-primary btn-sm" type="button" data-open-cart aria-haspopup="dialog">
+      Commander<span class="cart-count" data-cart-count>0</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============================ 1. HERO ============================ -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1 class="reveal">Sublimez<br>votre <span class="accent">teint</span></h1>
+        <p class="prose reveal">Pure &amp; Authentic. Savon noir marocain 100% naturel, préparé selon le rituel beldi.</p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-primary" href="#commander" data-goto-formules>Commander <span class="dot-sep">·</span> 5 000 FCFA</a>
+          <a class="link-quiet" href="#formules">Voir les deux formules</a>
+        </div>
+      </div>
+
+      <!-- Scene produit : photographies reelles des deux pots de 500 g.
+           Les originaux sont dans ./img/ ; ici ils sont integres en base64
+           pour garder un fichier unique et zero requete reseau. -->
+      <div class="stage glass reveal">
+        <div class="shots">
+          <figure class="shot shot-nila">
+            <button class="shot-btn" type="button" data-pick="nila" aria-label="Choisir la formule au Nila bleu et aller au produit">
+              <span class="photo img-nila" role="img" aria-label="Pot DJO-SKIN de 500 g, savon noir beldi au Nila bleu"></span>
+              <span class="shot-hint" aria-hidden="true">Choisir cette formule</span>
+            </button>
+            <figcaption>Au Nila</figcaption>
+          </figure>
+          <figure class="shot shot-aker">
+            <button class="shot-btn" type="button" data-pick="aker" aria-label="Choisir la formule à l'Aker Fassi et aller au produit">
+              <span class="photo img-aker" role="img" aria-label="Pot DJO-SKIN de 500 g, savon noir beldi à l'Aker Fassi"></span>
+              <span class="shot-hint" aria-hidden="true">Choisir cette formule</span>
+            </button>
+            <figcaption>À l'Aker Fassi</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 2. DEUX FORMULATIONS ============================ -->
+  <section class="formulas" id="formules">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Deux formulations</span>
+        <h2>Une base beldi, deux réponses pour votre peau</h2>
+        <p class="prose">Le même savon noir à l'huile d'olive, enrichi de deux pigments traditionnels marocains. Vous choisissez selon ce que votre peau demande aujourd'hui.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card card-nila reveal">
+          <div class="card-top">
+            <i aria-hidden="true"></i>
+            <h3>Au Nila bleu</h3>
+          </div>
+          <p class="prose role">Le pigment indigo du Sahel, réputé pour son action sur les marques et les zones d'ombre.</p>
+          <ul class="benefits">
+            <li><span>Éclaircit naturellement les zones sombres</span></li>
+            <li><span>Adoucit le grain de peau</span></li>
+            <li><span>Unifie le teint sur l'ensemble du corps</span></li>
+          </ul>
+        </article>
+
+        <article class="card card-aker reveal">
+          <div class="card-top">
+            <i aria-hidden="true"></i>
+            <h3>À l'Aker Fassi</h3>
+          </div>
+          <p class="prose role">Le pigment rouge de Fès, coquelicot et grenade, utilisé depuis des siècles pour raviver l'éclat.</p>
+          <ul class="benefits">
+            <li><span>Illumine le teint dès les premières utilisations</span></li>
+            <li><span>Purifie les pores en douceur</span></li>
+            <li><span>Ravive l'éclat naturel de la peau</span></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 3. BANNIERE RITUEL ============================ -->
+  <section class="banner" id="rituel">
+    <img class="banner-photo" alt="" aria-hidden="true" loading="lazy" decoding="async"
+         src="https://picsum.photos/seed/djoskin-hammam-steam/1600/900?grayscale&blur=3">
+    <svg class="zellige" aria-hidden="true">
+      <defs>
+        <pattern id="khatim" width="96" height="96" patternUnits="userSpaceOnUse">
+          <g fill="none" stroke="#FAF2F3" stroke-width="1">
+            <rect x="24" y="24" width="48" height="48"/>
+            <rect x="24" y="24" width="48" height="48" transform="rotate(45 48 48)"/>
+            <circle cx="48" cy="48" r="4"/>
+          </g>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#khatim)"/>
+    </svg>
+
+    <div class="wrap">
+      <blockquote class="reveal">
+        Le hammam n'est plus un lieu, c'est un moment que vous vous accordez
+        <span>Vingt minutes, une serviette chaude, un gant de kessa. Le savon noir fait le reste : il assouplit, il désincruste, il laisse une peau nette et souple.</span>
+      </blockquote>
+      <div class="badges reveal">
+        <span class="badge">100% Naturel</span>
+        <span class="badge">Tous types de peaux</span>
+        <span class="badge">Disponible à San Pedro</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 4. LE GESTE ============================ -->
+  <section class="geste" id="geste">
+    <div class="wrap">
+      <h2 class="reveal">Le geste juste, deux à trois fois par semaine</h2>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>Humidifier</h3>
+          <p class="prose">Sur peau mouillée et bien réchauffée. Cinq minutes de vapeur ouvrent les pores et préparent le grain.</p>
+        </div>
+        <div class="step reveal">
+          <h3>Appliquer</h3>
+          <p class="prose">Une noisette suffit pour le corps entier. Laissez poser dix minutes, jamais davantage.</p>
+        </div>
+        <div class="step reveal">
+          <h3>Gommer</h3>
+          <p class="prose">Au gant de kessa, en mouvements circulaires, puis rincez à l'eau tiède et hydratez.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 5. ACHAT ============================ -->
+  <section class="buy" id="commander" data-formula="aker">
+    <div class="wrap buy-grid">
+      <!-- Les deux photos sont empilees ; c'est l'attribut data-formula de la
+           section qui fait le fondu de l'une a l'autre. -->
+      <div class="buy-visual glass reveal">
+        <figure class="buy-shot">
+          <div class="buy-frame">
+            <div class="photo img-aker shot-a" role="img" aria-label="Pot DJO-SKIN de 500 g, savon noir beldi à l'Aker Fassi"></div>
+            <div class="photo img-nila shot-n" role="img" aria-label="Pot DJO-SKIN de 500 g, savon noir beldi au Nila bleu"></div>
+          </div>
+          <figcaption id="buy-caption">À l'Aker Fassi</figcaption>
+        </figure>
+
+        <!-- Vignettes de selection : deuxieme entree vers le choix de formule,
+             directement sur le visuel plutot que dans la liste de droite. -->
+        <div class="swatches">
+          <button class="swatch" type="button" data-pick="nila" data-swatch="nila" aria-pressed="false" aria-label="Voir la formule au Nila bleu">
+            <span class="img-nila"></span>
+          </button>
+          <button class="swatch is-active" type="button" data-pick="aker" data-swatch="aker" aria-pressed="true" aria-label="Voir la formule à l'Aker Fassi">
+            <span class="img-aker"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <h2>Savon noir marocain beldi 500 g</h2>
+        <div class="price-row">
+          <span class="price">5 000<small>FCFA</small></span>
+          <span class="price-note">Le pot de 500 g, soit environ deux mois de rituel.</span>
+        </div>
+
+        <form id="buy-form" novalidate>
+          <fieldset>
+            <legend>Sélectionnez votre formule</legend>
+            <div class="options">
+              <label class="option option-nila">
+                <input type="radio" name="formule" value="nila">
+                <span>
+                  <i class="opt-dot" aria-hidden="true"></i>
+                  <span class="opt-body"><b>Au Nila</b><em>Zones sombres, grain de peau</em></span>
+                </span>
+              </label>
+              <label class="option">
+                <input type="radio" name="formule" value="aker" checked>
+                <span>
+                  <i class="opt-dot" aria-hidden="true"></i>
+                  <span class="opt-body"><b>Aker Fassi</b><em>Éclat, pores, luminosité</em></span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="buy-cta">
+            <button class="btn btn-primary btn-block" type="submit">Ajouter au panier <span class="btn-arrow" aria-hidden="true">→</span></button>
+            <!-- A ajuster aux conditions reelles de livraison. -->
+            <p class="buy-note" id="buy-status" role="status">Livraison et retrait disponibles à San Pedro.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <span class="brand">DJO<i>-</i>SKIN</span>
+    <span>Savon noir marocain beldi, préparé à la main.</span>
+    <a class="foot-link" href="https://wa.me/212775401498" target="_blank" rel="noopener">WhatsApp +212 775 401 498</a>
+    <span>San Pedro, Côte d'Ivoire</span>
+  </div>
+</footer>
+
+<!-- ============================ PANIER ============================ -->
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="cart" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
+  <div class="cart-head">
+    <h2 id="cart-title">Votre commande</h2>
+    <button class="cart-close" type="button" data-close-cart aria-label="Fermer le panier">&times;</button>
+  </div>
+
+  <div class="cart-body">
+    <div class="cart-empty" id="cart-empty">
+      <p>Votre panier est vide.</p>
+      <button class="btn btn-primary" type="button" data-close-cart data-goto-formules>Choisir une formule</button>
+    </div>
+
+    <div id="cart-filled" hidden>
+      <ul class="cart-lines" id="cart-lines"></ul>
+
+      <div class="cart-totals">
+        <div><span>Sous-total</span><span id="sum-sub">0 FCFA</span></div>
+        <div><span>Livraison à San Pedro</span><span>À convenir</span></div>
+        <div class="grand"><span>Total</span><b id="sum-total">0 FCFA</b></div>
+      </div>
+
+      <form id="order-form" novalidate>
+        <div class="field">
+          <label for="f-name">Nom complet</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Aïcha Koffi">
+          <p class="err">Indiquez votre nom.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-tel">Numéro WhatsApp</label>
+          <input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="07 00 00 00 00">
+          <p class="err">Indiquez un numéro d'au moins 8 chiffres.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-addr">Quartier et point de repère</label>
+          <textarea id="f-addr" name="addr" autocomplete="street-address" placeholder="Quartier Balmer, près de la pharmacie du port"></textarea>
+          <p class="err">Indiquez où livrer.</p>
+        </div>
+
+        <div class="field">
+          <label id="pay-label">Mode de paiement</label>
+          <div class="pay-list" role="radiogroup" aria-labelledby="pay-label">
+            <label class="pay">
+              <input type="radio" name="pay" value="Espèces à la livraison" checked>
+              <span><b>Espèces à la livraison<em>Vous réglez en main propre à la réception</em></b></span>
+            </label>
+            <label class="pay">
+              <input type="radio" name="pay" value="Mobile Money à la livraison">
+              <span><b>Mobile Money à la livraison<em>Orange, MTN, Moov ou Wave au moment de la remise</em></b></span>
+            </label>
+            <!-- Cette option n'apparait que si PAYMENT_LINK est renseigne dans le script. -->
+            <label class="pay" id="pay-online-opt" hidden>
+              <input type="radio" name="pay" value="Paiement en ligne (réglé avant livraison)">
+              <span><b>Paiement en ligne<em>Wave, carte ou Mobile Money, avant la livraison</em></b></span>
+            </label>
+          </div>
+
+          <div class="pay-box" id="pay-box" hidden>
+            <p>Réglez d’abord en ligne, puis envoyez la commande pour que nous préparions votre pot.</p>
+            <a class="btn btn-primary btn-block" id="pay-link" href="#" target="_blank" rel="noopener">Payer maintenant</a>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="cart-foot" id="cart-foot" hidden>
+    <p class="cart-msg" id="cart-msg" role="status">Votre commande part sur WhatsApp, déjà rédigée. Vous confirmez l'envoi vous-même.</p>
+    <button class="btn btn-primary btn-block" type="submit" form="order-form" id="cart-submit">Envoyer la commande</button>
+    <button class="cart-secondary" type="button" id="cart-copy">Copier le récapitulatif</button>
+  </div>
+</aside>
+
+<script src="assets/js/app.js"></script>
+</html>
+
